@@ -107,5 +107,4 @@ A keyword match also does not necessarily mean that the retrieved FAQ is relevan
 
 **Areej Zahra**
 
-GitHub: [areejzahra-ai](https://github.com/areejzahra-ai)# customer-support-rag-knowledge-base
-A Pandas project focused on preparing a customer support FAQ knowledge base and testing basic keyword-based retrieval for a future RAG chatbot.
+GitHub: [areejzahra-ai](https://github.com/areejzahra-ai)
